@@ -12,6 +12,14 @@
   transform: translateY(24px);
 }
 
+/* 兜底：万一 main.js 加载失败（脚本 404、被拦截、语法错误），
+   给 <html> 加上 .no-anim，让卡片直接显示，别整页空白。 */
+.no-anim .card {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.3s ease;
+}
+
 .section-kicker {
   margin-bottom: 12px;
   color: var(--text-muted);

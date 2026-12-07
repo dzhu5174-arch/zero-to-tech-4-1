@@ -1,4 +1,4 @@
-import { animate, scrambleText } from "https://cdn.jsdelivr.net/npm/animejs@4/+esm";
+import { animate, scrambleText } from "./vendor/anime.esm.js";
 
 export function initScoreAnim() {
   var btn = document.querySelector(".primary-button");
